@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1. System verification",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Modeling concurrent systems",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Linear-time properties",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Regular properties",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Linear temporal logic",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Computation tree logic",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. Equivalences and abstraction",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Partial-order reduction",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Timed automata",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Probabilistic systems",
+    "file": "chapters/ch-10.md"
+  }
+]

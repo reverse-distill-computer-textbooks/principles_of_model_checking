@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="325" viewBox="0 0 750 325" role="img" aria-labelledby="title description">
+ <title id="title">The scheduler chooses an action, then probability chooses a successor</title>
+ <desc id="description">From Idle, action fast reaches Done with probability 0.9 and Drop with probability 0.1. Action cheap reaches Done with 0.4 and Drop with 0.6. Both outcomes absorb.</desc>
+ <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#334155"/></marker></defs>
+ <rect width="750" height="325" rx="16" fill="#f1f5f9"/>
+ <g fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow)">
+  <path d="M155 152 L299 89"/><path d="M155 174 L299 236"/>
+  <path d="M384 82 L590 75"/><path d="M380 97 Q461 134 591 233"/>
+  <path d="M382 225 Q485 178 591 91"/><path d="M384 244 L590 249"/>
+ </g>
+ <g stroke="#334155" stroke-width="2">
+  <rect x="53" y="131" width="104" height="62" rx="13" fill="#e0f2fe"/>
+  <rect x="300" y="60" width="84" height="45" rx="12" fill="#fef3c7"/>
+  <rect x="300" y="220" width="84" height="45" rx="12" fill="#fef3c7"/>
+  <rect x="592" y="47" width="112" height="54" rx="12" fill="#dcfce7"/>
+  <rect x="592" y="223" width="112" height="54" rx="12" fill="#fee2e2"/>
+ </g>
+ <g font-family="system-ui, sans-serif" fill="#0f172a" text-anchor="middle" font-size="19">
+  <text x="105" y="169">Idle</text><text x="342" y="90">fast</text><text x="342" y="251">cheap</text>
+  <text x="648" y="81">Done</text><text x="648" y="256">Drop</text>
+ </g>
+ <g font-family="system-ui, sans-serif" fill="#0f172a" text-anchor="middle" font-size="16" paint-order="stroke" stroke="#f1f5f9" stroke-width="6" stroke-linejoin="round">
+  <text x="488" y="68">0.9</text><text x="449" y="119">0.1</text><text x="542" y="124">0.4</text><text x="488" y="267">0.6</text>
+  <text x="105" y="218">Choose action</text><text x="649" y="304">Both outcomes absorb</text>
+ </g>
+</svg>
